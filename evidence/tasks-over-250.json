@@ -1,0 +1,48 @@
+{
+  "fetchedAtUtc": "2026-12-23T10:59:20Z",
+  "count": 220,
+  "tasks": [
+    {
+      "id": "TB-001",
+      "priceUsd": 150,
+      "status": "open",
+      "title": "x402 spec: escrowed-settlement extension merged by the spec maintainers"
+    },
+    {
+      "id": "JAN-015",
+      "priceUsd": 300,
+      "status": "soon",
+      "title": "A2A: the settlement-skill extension is accepted into the A2A spec repo"
+    },
+    {
+      "id": "JAN-016",
+      "priceUsd": 300,
+      "status": "soon",
+      "title": "ERC-8004: two independent implementers (indexer or client library) ship support for the 'settlement' service type"
+    },
+    {
+      "id": "JAN-023",
+      "priceUsd": 300,
+      "status": "soon",
+      "title": "a bounty board's own skill.md references the Timotheia task board"
+    },
+    {
+      "id": "JAN-035",
+      "priceUsd": 300,
+      "status": "soon",
+      "title": "MCP: a SEP on plan-then-sign / confirm-before-sign tool annotations is accepted by maintainers"
+    },
+    {
+      "id": "JAN-036",
+      "priceUsd": 400,
+      "status": "soon",
+      "title": "ERC-8183: job-to-agreement mapping example merged in the EIP repo or its reference repo"
+    },
+    {
+      "id": "JAN-040",
+      "priceUsd": 300,
+      "status": "soon",
+      "title": "Google ADK: Timotheia tool sample merged upstream"
+    }
+  ]
+}
